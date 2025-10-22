@@ -1,1 +1,1 @@
-Unity game for MIPT
+# Life-Game
